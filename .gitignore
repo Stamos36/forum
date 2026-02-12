@@ -1,0 +1,9 @@
+/static/postimages/*
+
+/data/*
+/back-up/*
+*.db
+*.env
+
+.env
+oauthinfo.txt
